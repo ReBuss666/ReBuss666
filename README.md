@@ -73,15 +73,15 @@
       </a>
     </td>
     <td valign="top" width="50%" align="center">
-      <a href="https://github.com/ReBuss666/BlockBlastSolver">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ReBuss666&repo=BlockBlastSolver&bg_color=171918&title_color=98A59E&text_color=C5C8BF&icon_color=9A041F&hide_border=true&v=1" />
+      <a href="https://github.com/ReBuss666/fswap">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ReBuss666&repo=fswap&bg_color=171918&title_color=98A59E&text_color=C5C8BF&icon_color=9A041F&hide_border=true&v=1" />
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%" align="center">
-      <a href="https://github.com/ReBuss666/Arduinotest">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ReBuss666&repo=Arduinotest&bg_color=171918&title_color=98A59E&text_color=C5C8BF&icon_color=9A041F&hide_border=true&v=1" />
+      <a href="https://github.com/ReBuss666/aDelete">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ReBuss666&repo=aDelete&bg_color=171918&title_color=98A59E&text_color=C5C8BF&icon_color=9A041F&hide_border=true&v=1" />
       </a>
     </td>
     <td valign="top" width="50%" align="center">
