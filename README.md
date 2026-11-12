@@ -31,7 +31,9 @@
 │                                                                  │
 └──────────────────────────────────────────────────────────────────┘
 ```
+
 <!-- ─────────────────────── TECH STACK ───────────────────────── -->
+
 `❯ cat stack.conf`
 
 <div align="center">
@@ -60,37 +62,6 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-171918?style=for-the-badge&logo=opencv&logoColor=C5C8BF)
 
 </div>
-
-<!-- ─────────────────────── PROJECTS ─────────────────────────── -->
-
-`❯ ls -la ~/projects/`
-
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-  <tr>
-    <td valign="top" width="50%" align="center">
-      <a href="https://github.com/ReBuss666/VoxetGameEngine">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ReBuss666&repo=VoxetGameEngine&bg_color=171918&title_color=98A59E&text_color=C5C8BF&icon_color=9A041F&hide_border=true&v=1" />
-      </a>
-    </td>
-    <td valign="top" width="50%" align="center">
-      <a href="https://github.com/ReBuss666/fswap">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ReBuss666&repo=fswap&bg_color=171918&title_color=98A59E&text_color=C5C8BF&icon_color=9A041F&hide_border=true&v=1" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%" align="center">
-      <a href="https://github.com/ReBuss666/aDelete">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ReBuss666&repo=aDelete&bg_color=171918&title_color=98A59E&text_color=C5C8BF&icon_color=9A041F&hide_border=true&v=1" />
-      </a>
-    </td>
-    <td valign="top" width="50%" align="center">
-      <a href="https://github.com/ReBuss666/opencvtest">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ReBuss666&repo=opencvtest&bg_color=171918&title_color=98A59E&text_color=C5C8BF&icon_color=9A041F&hide_border=true&v=1" />
-      </a>
-    </td>
-  </tr>
-</table>
 
 <!-- ──────────────────── CURRENTLY WORKING ON ─────────────────── -->
 
