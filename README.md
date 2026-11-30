@@ -70,13 +70,13 @@
 ```text
  process                    progress          context
  ────────────────────────────────────────────────────────────────────
- Voxet Engine              [▓▓▓░░░░░░░]   →  Doom-like 2.5D sector-based engine
- System Automation         [▓▓▓▓▓▓░░░░]   →  ACPI profiling, Bash tooling
- CV & Hardware             [▓▓░░░░░░░░]   →  OpenCV puzzle solvers & Arduino projects
- C#/C++                    [▓░░░░░░░░░]   →  Object-Oriented Programming
- Graphics & Shaders        [▓░░░░░░░░░]   →  OpenGL, HLSL/GLSL rendering pipelines
- Algorithms & Math         [▓░░░░░░░░░]   →  Computational geometry, pathfinding
- DevOps & CI/CD            [▓▓░░░░░░░░]   →  Docker, GitHub Actions, automated testing pipelines
+ KinePit                   [▓░░░░░░░░░]   →  OpenGl low level game engine
+ System Automation         [▓▓▓▓▓▓▓▓░░]   →  ACPI profiling, Bash tooling
+ CV & Hardware             [▓▓▓▓░░░░░░]   →  OpenCV puzzle solvers & Arduino projects
+ C#/C++                    [▓▓▓▓░░░░░░]   →  Object-Oriented Programming
+ Graphics & Shaders        [▓▓▓▓▓░░░░░]   →  OpenGL, HLSL/GLSL rendering pipelines
+ Algorithms & Math         [▓▓▓▓░░░░░░]   →  Computational geometry, pathfinding
+ DevOps & CI/CD            [▓▓▓▓░░░░░░]   →  Docker, GitHub Actions, automated testing pipelines
 ```
 
 <!-- ───────────────────────── STATS ───────────────────────────── -->
